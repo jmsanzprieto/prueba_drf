@@ -1,0 +1,46 @@
+[
+  {
+    "model": "zoo_api.familia",
+    "pk": 1,
+    "fields": {
+      "nombre": "Felidae"
+    }
+  },
+  {
+    "model": "zoo_api.familia",
+    "pk": 2,
+    "fields": {
+      "nombre": "Canidae"
+    }
+  },
+  {
+    "model": "zoo_api.animal",
+    "pk": 1,
+    "fields": {
+      "nombre_vulgar": "León",
+      "nombre_cientifico": "Panthera leo",
+      "familia": 1,
+      "en_peligro_de_extincion": false
+    }
+  },
+  {
+    "model": "zoo_api.animal",
+    "pk": 2,
+    "fields": {
+      "nombre_vulgar": "Tigre de Bengala",
+      "nombre_cientifico": "Panthera tigris tigris",
+      "familia": 1,
+      "en_peligro_de_extincion": true
+    }
+  },
+  {
+    "model": "zoo_api.animal",
+    "pk": 3,
+    "fields": {
+      "nombre_vulgar": "Lobo Gris",
+      "nombre_cientifico": "Canis lupus",
+      "familia": 2,
+      "en_peligro_de_extincion": false
+    }
+  }
+]
